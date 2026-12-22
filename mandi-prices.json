@@ -1,0 +1,72 @@
+{
+  "source": "Directorate of Marketing and Inspection (DMI), Ministry of Agriculture and Farmers Welfare — AGMARKNET / data.gov.in",
+  "source_url": "https://www.data.gov.in/resource/variety-wise-daily-market-prices-data-commodity",
+  "resource_id": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+  "retrieved_at": "2026-12-22T16:16:43.087851+00:00",
+  "checked_date": "2026-12-22",
+  "coverage": "SPSR Nellore, Andhra Pradesh · Paddy(Common) · all 5 records shown for 21 December 2026. No record returned for 22 December.",
+  "method": "government_preview",
+  "unit_note": "Market prices are reported in rupees. The source preview does not show an explicit weight unit; confirm the unit with the mandi before transacting.",
+  "records": [
+    {
+      "state": "Andhra Pradesh",
+      "district": "SPSR Nellore",
+      "market": "Atmakur (SPSR Nellore District) APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Nellore Sanna",
+      "grade": "FAQ",
+      "date": "2026-12-21",
+      "min_price": 2380,
+      "modal_price": 2441,
+      "max_price": 2500
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "SPSR Nellore",
+      "market": "Gudur APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Other",
+      "grade": "Local",
+      "date": "2026-12-21",
+      "min_price": 2460,
+      "modal_price": 2485,
+      "max_price": 2540
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "SPSR Nellore",
+      "market": "Kavali APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Other",
+      "grade": "Local",
+      "date": "2026-12-21",
+      "min_price": 2350,
+      "modal_price": 2450,
+      "max_price": 2550
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "SPSR Nellore",
+      "market": "Kovur APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy",
+      "grade": "Local",
+      "date": "2026-12-21",
+      "min_price": 2400,
+      "modal_price": 2500,
+      "max_price": 2550
+    },
+    {
+      "state": "Andhra Pradesh",
+      "district": "SPSR Nellore",
+      "market": "Udayagiri APMC",
+      "commodity": "Paddy(Common)",
+      "variety": "Paddy",
+      "grade": "Local",
+      "date": "2026-12-21",
+      "min_price": 2441,
+      "modal_price": 2451,
+      "max_price": 2461
+    }
+  ]
+}

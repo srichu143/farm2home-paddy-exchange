@@ -1,0 +1,31 @@
+name: Refresh government mandi prices
+on:
+  schedule:
+    - cron: '15 5,14 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: refresh-mandi-prices
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch official AP paddy prices
+        env:
+          OGD_API_KEY: ${{ secrets.OGD_API_KEY }}
+        run: python3 refresh_mandi_prices.py
+      - name: Publish updated public data snapshot
+        run: |
+          if git diff --quiet -- mandi-prices.json; then
+            echo 'No updated snapshot.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add mandi-prices.json
+          git commit -m 'Refresh official mandi price snapshot'
+          git push
